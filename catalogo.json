@@ -115,14 +115,59 @@
       "sha256": "84D34081AD8551988E4A764CF1770986928A9C4E8BC13594546C85F0985D3D1C",
       "revitVersion": "2027",
       "notes": "Iconos gris y dorado con proporciones uniformes en Revit y AngelBIM Hub."
+    },
+    {
+      "version": "0.2.196",
+      "url": "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/revit2025-v0.2.196/AngelBIM-guardado-Revit2025-0.2.196.zip",
+      "sha256": "81455EEC031BCEBF71F4967F9696F8F7044505A523988D4801E41788F4559484",
+      "id": "guardado",
+      "name": "Guardado automático",
+      "revitVersion": "2025",
+      "notes": "Primera versión para Revit 2025."
+    },
+    {
+      "version": "0.2.196",
+      "url": "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/revit2025-v0.2.196/AngelBIM-lamas-Revit2025-0.2.196.zip",
+      "sha256": "6BD9DF56D815676FEBC586204D80C6A8C082E06CB7E8BB5875B03C7CF40DA2B9",
+      "id": "lamas",
+      "name": "Lamas",
+      "revitVersion": "2025",
+      "notes": "Primera versión para Revit 2025."
+    },
+    {
+      "version": "0.2.196",
+      "url": "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/revit2025-v0.2.196/AngelBIM-patrones-Revit2025-0.2.196.zip",
+      "sha256": "5E410C6AEF67D54AED550DADD755C5310BD09007B505413823A6BE1FDE79741A",
+      "id": "patrones",
+      "name": "Patrones",
+      "revitVersion": "2025",
+      "notes": "Primera versión para Revit 2025."
+    },
+    {
+      "version": "0.2.196",
+      "url": "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/revit2025-v0.2.196/AngelBIM-plantas-Revit2025-0.2.196.zip",
+      "sha256": "0DE02B6AA6CEFEE1CF3C4818751C4E89792A54964341AF90B8C3BE468E5F77CF",
+      "id": "plantas",
+      "name": "Plantas tipo",
+      "revitVersion": "2025",
+      "notes": "Primera versión para Revit 2025."
+    },
+    {
+      "version": "0.2.196",
+      "url": "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/revit2025-v0.2.196/AngelBIM-trazo-Revit2025-0.2.196.zip",
+      "sha256": "84D52EF91E1A7FB9DF09AE50D1C84C0C083F90B7F317310654BBD5CC0243CB8A",
+      "id": "trazo",
+      "name": "Trazo",
+      "revitVersion": "2025",
+      "notes": "Primera versión para Revit 2025."
     }
   ],
   "hub": {
-    "url": "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/modulos-v0.2.185/Instalar-AngelBIM-Hub-0.2.185.exe",
-    "version": "0.2.185",
+    "url": "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/revit2025-v0.2.196/Instalar-AngelBIM-Hub-0.2.196.exe",
+    "version": "0.2.196",
     "id": "hub",
     "name": "AngelBIM Hub",
-    "sha256": "101BA19D033838E827BD09B6153AF67689B2E7BD9535830D7103297420E18D55",
-    "notes": "Iconos gris y dorado con proporciones uniformes en Revit y AngelBIM Hub."
+    "sha256": "37FA13A31C25B11C2AF53FFA9D4FCC60F58DE656CE2CFE586861AE736156A9F5",
+    "notes": "Añade Revit 2025 al selector de AngelBIM Hub y habilita la instalación de sus módulos."
   }
 }
