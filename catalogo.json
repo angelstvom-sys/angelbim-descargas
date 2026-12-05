@@ -1,173 +1,310 @@
 {
-  "update": {
-    "version": "0.2.107",
-    "name": "AngelBIM",
-    "sha256": "A04E4E5AD6D1145F477B35ECA9CDA78E4B5F0DCF55CE14DBAA44CD63493A0684",
-    "notes": "Trama abre un solo panel para seleccionar una cara plana o curva en el modelo, previsualizar y generar el patrón.",
-    "url": "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/v0.2.107/Instalar.AngelBIM.exe"
-  },
-  "packs": [],
-  "modules": [
-    {
-      "sha256": "54B174B5509475695F54477BBB464352358A18E5CE85A8331FC5EB4977318AED",
-      "url": "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/colocacion-v0.2.191/AngelBIM-colocacion-Revit2026-0.2.191.zip",
-      "name": "Colocación masiva",
-      "id": "colocacion",
-      "revitVersion": "2026",
-      "version": "0.2.191",
-      "notes": "Botón + Añadir junto al selector de familia. La forma de colocación, la separación y las filas de cuadrícula aparecen al comienzo del panel."
-    },
-    {
-      "sha256": "144335DA6002F6273AC38951F0E7A0094277DAFD93D1BFE99DBA9B862626CA03",
-      "url": "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/colocacion-v0.2.191/AngelBIM-colocacion-Revit2027-0.2.191.zip",
-      "name": "Colocación masiva",
-      "id": "colocacion",
-      "revitVersion": "2027",
-      "version": "0.2.191",
-      "notes": "Botón + Añadir junto al selector de familia. La forma de colocación, la separación y las filas de cuadrícula aparecen al comienzo del panel."
-    },
-    {
-      "sha256": "BE645D2DD2F81C1619967D6FB24478B3D9EACC5A7F477A919F02743D1D808564",
-      "url": "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/guardado-v0.2.193/AngelBIM-guardado-Revit2026-0.2.193.zip",
-      "name": "Guardado automático",
-      "id": "guardado",
-      "revitVersion": "2026",
-      "version": "0.2.193",
-      "notes": "Ventana más estrecha y alta. Carpeta de respaldos y Buscar carpeta visibles arriba. Todos los ajustes aparecen sin desplazamiento."
-    },
-    {
-      "sha256": "68DD183717BB9DF8D48F9CB8F4C785DB60657B3F71320EE2C351B765DA125300",
-      "url": "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/guardado-v0.2.193/AngelBIM-guardado-Revit2027-0.2.193.zip",
-      "name": "Guardado automático",
-      "id": "guardado",
-      "revitVersion": "2027",
-      "version": "0.2.193",
-      "notes": "Ventana más estrecha y alta. Carpeta de respaldos y Buscar carpeta visibles arriba. Todos los ajustes aparecen sin desplazamiento."
-    },
-    {
-      "sha256": "13E6A129C17263DC782A81CB9DED7693FB9255C6922EF5BAF2F924C025A062FF",
-      "url": "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/modulos-v0.2.185/AngelBIM-patrones-Revit2026-0.2.185.zip",
-      "name": "Patrones",
-      "id": "patrones",
-      "revitVersion": "2026",
-      "version": "0.2.185",
-      "notes": "Iconos gris y dorado con proporciones uniformes en Revit y AngelBIM Hub."
-    },
-    {
-      "sha256": "9DFD66BAA775D06E969458FA46CB1F343DC947F1C9612AFA2DED7F2B688D16F7",
-      "url": "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/modulos-v0.2.185/AngelBIM-patrones-Revit2027-0.2.185.zip",
-      "name": "Patrones",
-      "id": "patrones",
-      "revitVersion": "2027",
-      "version": "0.2.185",
-      "notes": "Iconos gris y dorado con proporciones uniformes en Revit y AngelBIM Hub."
-    },
-    {
-      "sha256": "FD0BEA3DBD6400D59983C5A60A0BDD3531E9432A6EAF8E3E56733BD5467FDDCE",
-      "url": "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/plantas-v0.2.195/AngelBIM-plantas-Revit2026-0.2.195.zip",
-      "name": "Plantas tipo",
-      "id": "plantas",
-      "revitVersion": "2026",
-      "version": "0.2.195",
-      "notes": "Muestra todos los niveles de destino por elevación, incluso si todavía no tienen una vista de planta."
-    },
-    {
-      "sha256": "B7BB05E3D21F8BA62310532239FCED50433D57442AF5045828DF06864C15FD04",
-      "url": "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/plantas-v0.2.195/AngelBIM-plantas-Revit2027-0.2.195.zip",
-      "name": "Plantas tipo",
-      "id": "plantas",
-      "revitVersion": "2027",
-      "version": "0.2.195",
-      "notes": "Muestra todos los niveles de destino por elevación, incluso si todavía no tienen una vista de planta."
-    },
-    {
-      "sha256": "A950EBFF7FC8D53C4E9A43D454738B220AEE0FDEAB09F40B0C52BFB0CFA9583A",
-      "url": "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/modulos-v0.2.185/AngelBIM-trazo-Revit2026-0.2.185.zip",
-      "name": "Trazo",
-      "id": "trazo",
-      "revitVersion": "2026",
-      "version": "0.2.185",
-      "notes": "Iconos gris y dorado con proporciones uniformes en Revit y AngelBIM Hub."
-    },
-    {
-      "sha256": "80400F668690C771E29E07D28C6C9CDD9D86B22A88EAEED5810E4613A504C9E1",
-      "url": "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/modulos-v0.2.185/AngelBIM-trazo-Revit2027-0.2.185.zip",
-      "name": "Trazo",
-      "id": "trazo",
-      "revitVersion": "2027",
-      "version": "0.2.185",
-      "notes": "Iconos gris y dorado con proporciones uniformes en Revit y AngelBIM Hub."
-    },
-    {
-      "name": "Lamas",
-      "url": "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/modulos-v0.2.185/AngelBIM-lamas-Revit2026-0.2.185.zip",
-      "version": "0.2.185",
-      "id": "lamas",
-      "sha256": "1EF6F924B5205BAADF7FA31261A2700E7385A12EA5DAE8A279BADCA41220726A",
-      "revitVersion": "2026",
-      "notes": "Iconos gris y dorado con proporciones uniformes en Revit y AngelBIM Hub."
-    },
-    {
-      "name": "Lamas",
-      "url": "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/modulos-v0.2.185/AngelBIM-lamas-Revit2027-0.2.185.zip",
-      "version": "0.2.185",
-      "id": "lamas",
-      "sha256": "84D34081AD8551988E4A764CF1770986928A9C4E8BC13594546C85F0985D3D1C",
-      "revitVersion": "2027",
-      "notes": "Iconos gris y dorado con proporciones uniformes en Revit y AngelBIM Hub."
-    },
-    {
-      "version": "0.2.196",
-      "url": "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/revit2025-v0.2.196/AngelBIM-guardado-Revit2025-0.2.196.zip",
-      "sha256": "81455EEC031BCEBF71F4967F9696F8F7044505A523988D4801E41788F4559484",
-      "id": "guardado",
-      "name": "Guardado automático",
-      "revitVersion": "2025",
-      "notes": "Primera versión para Revit 2025."
-    },
-    {
-      "version": "0.2.196",
-      "url": "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/revit2025-v0.2.196/AngelBIM-lamas-Revit2025-0.2.196.zip",
-      "sha256": "6BD9DF56D815676FEBC586204D80C6A8C082E06CB7E8BB5875B03C7CF40DA2B9",
-      "id": "lamas",
-      "name": "Lamas",
-      "revitVersion": "2025",
-      "notes": "Primera versión para Revit 2025."
-    },
-    {
-      "version": "0.2.196",
-      "url": "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/revit2025-v0.2.196/AngelBIM-patrones-Revit2025-0.2.196.zip",
-      "sha256": "5E410C6AEF67D54AED550DADD755C5310BD09007B505413823A6BE1FDE79741A",
-      "id": "patrones",
-      "name": "Patrones",
-      "revitVersion": "2025",
-      "notes": "Primera versión para Revit 2025."
-    },
-    {
-      "version": "0.2.196",
-      "url": "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/revit2025-v0.2.196/AngelBIM-plantas-Revit2025-0.2.196.zip",
-      "sha256": "0DE02B6AA6CEFEE1CF3C4818751C4E89792A54964341AF90B8C3BE468E5F77CF",
-      "id": "plantas",
-      "name": "Plantas tipo",
-      "revitVersion": "2025",
-      "notes": "Primera versión para Revit 2025."
-    },
-    {
-      "version": "0.2.196",
-      "url": "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/revit2025-v0.2.196/AngelBIM-trazo-Revit2025-0.2.196.zip",
-      "sha256": "84D52EF91E1A7FB9DF09AE50D1C84C0C083F90B7F317310654BBD5CC0243CB8A",
-      "id": "trazo",
-      "name": "Trazo",
-      "revitVersion": "2025",
-      "notes": "Primera versión para Revit 2025."
-    }
-  ],
-  "hub": {
-    "url": "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/revit2025-v0.2.196/Instalar-AngelBIM-Hub-0.2.196.exe",
-    "version": "0.2.196",
-    "id": "hub",
-    "name": "AngelBIM Hub",
-    "sha256": "37FA13A31C25B11C2AF53FFA9D4FCC60F58DE656CE2CFE586861AE736156A9F5",
-    "notes": "Añade Revit 2025 al selector de AngelBIM Hub y habilita la instalación de sus módulos."
-  }
+    "update":  {
+                   "version":  "0.2.107",
+                   "name":  "AngelBIM",
+                   "sha256":  "A04E4E5AD6D1145F477B35ECA9CDA78E4B5F0DCF55CE14DBAA44CD63493A0684",
+                   "notes":  "Trama abre un solo panel para seleccionar una cara plana o curva en el modelo, previsualizar y generar el patrón.",
+                   "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/v0.2.107/Instalar.AngelBIM.exe"
+               },
+    "packs":  [
+
+              ],
+    "modules":  [
+                    {
+                        "sha256":  "54B174B5509475695F54477BBB464352358A18E5CE85A8331FC5EB4977318AED",
+                        "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/colocacion-v0.2.191/AngelBIM-colocacion-Revit2026-0.2.191.zip",
+                        "name":  "Colocación masiva",
+                        "id":  "colocacion",
+                        "revitVersion":  "2026",
+                        "version":  "0.2.191",
+                        "notes":  "Botón + Añadir junto al selector de familia. La forma de colocación, la separación y las filas de cuadrícula aparecen al comienzo del panel."
+                    },
+                    {
+                        "sha256":  "144335DA6002F6273AC38951F0E7A0094277DAFD93D1BFE99DBA9B862626CA03",
+                        "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/colocacion-v0.2.191/AngelBIM-colocacion-Revit2027-0.2.191.zip",
+                        "name":  "Colocación masiva",
+                        "id":  "colocacion",
+                        "revitVersion":  "2027",
+                        "version":  "0.2.191",
+                        "notes":  "Botón + Añadir junto al selector de familia. La forma de colocación, la separación y las filas de cuadrícula aparecen al comienzo del panel."
+                    },
+                    {
+                        "sha256":  "BE645D2DD2F81C1619967D6FB24478B3D9EACC5A7F477A919F02743D1D808564",
+                        "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/guardado-v0.2.193/AngelBIM-guardado-Revit2026-0.2.193.zip",
+                        "name":  "Guardado automático",
+                        "id":  "guardado",
+                        "revitVersion":  "2026",
+                        "version":  "0.2.193",
+                        "notes":  "Ventana más estrecha y alta. Carpeta de respaldos y Buscar carpeta visibles arriba. Todos los ajustes aparecen sin desplazamiento."
+                    },
+                    {
+                        "sha256":  "68DD183717BB9DF8D48F9CB8F4C785DB60657B3F71320EE2C351B765DA125300",
+                        "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/guardado-v0.2.193/AngelBIM-guardado-Revit2027-0.2.193.zip",
+                        "name":  "Guardado automático",
+                        "id":  "guardado",
+                        "revitVersion":  "2027",
+                        "version":  "0.2.193",
+                        "notes":  "Ventana más estrecha y alta. Carpeta de respaldos y Buscar carpeta visibles arriba. Todos los ajustes aparecen sin desplazamiento."
+                    },
+                    {
+                        "sha256":  "13E6A129C17263DC782A81CB9DED7693FB9255C6922EF5BAF2F924C025A062FF",
+                        "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/modulos-v0.2.185/AngelBIM-patrones-Revit2026-0.2.185.zip",
+                        "name":  "Patrones",
+                        "id":  "patrones",
+                        "revitVersion":  "2026",
+                        "version":  "0.2.185",
+                        "notes":  "Iconos gris y dorado con proporciones uniformes en Revit y AngelBIM Hub."
+                    },
+                    {
+                        "sha256":  "9DFD66BAA775D06E969458FA46CB1F343DC947F1C9612AFA2DED7F2B688D16F7",
+                        "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/modulos-v0.2.185/AngelBIM-patrones-Revit2027-0.2.185.zip",
+                        "name":  "Patrones",
+                        "id":  "patrones",
+                        "revitVersion":  "2027",
+                        "version":  "0.2.185",
+                        "notes":  "Iconos gris y dorado con proporciones uniformes en Revit y AngelBIM Hub."
+                    },
+                    {
+                        "sha256":  "FD0BEA3DBD6400D59983C5A60A0BDD3531E9432A6EAF8E3E56733BD5467FDDCE",
+                        "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/plantas-v0.2.195/AngelBIM-plantas-Revit2026-0.2.195.zip",
+                        "name":  "Plantas tipo",
+                        "id":  "plantas",
+                        "revitVersion":  "2026",
+                        "version":  "0.2.195",
+                        "notes":  "Muestra todos los niveles de destino por elevación, incluso si todavía no tienen una vista de planta."
+                    },
+                    {
+                        "sha256":  "B7BB05E3D21F8BA62310532239FCED50433D57442AF5045828DF06864C15FD04",
+                        "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/plantas-v0.2.195/AngelBIM-plantas-Revit2027-0.2.195.zip",
+                        "name":  "Plantas tipo",
+                        "id":  "plantas",
+                        "revitVersion":  "2027",
+                        "version":  "0.2.195",
+                        "notes":  "Muestra todos los niveles de destino por elevación, incluso si todavía no tienen una vista de planta."
+                    },
+                    {
+                        "sha256":  "A950EBFF7FC8D53C4E9A43D454738B220AEE0FDEAB09F40B0C52BFB0CFA9583A",
+                        "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/modulos-v0.2.185/AngelBIM-trazo-Revit2026-0.2.185.zip",
+                        "name":  "Trazo",
+                        "id":  "trazo",
+                        "revitVersion":  "2026",
+                        "version":  "0.2.185",
+                        "notes":  "Iconos gris y dorado con proporciones uniformes en Revit y AngelBIM Hub."
+                    },
+                    {
+                        "sha256":  "80400F668690C771E29E07D28C6C9CDD9D86B22A88EAEED5810E4613A504C9E1",
+                        "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/modulos-v0.2.185/AngelBIM-trazo-Revit2027-0.2.185.zip",
+                        "name":  "Trazo",
+                        "id":  "trazo",
+                        "revitVersion":  "2027",
+                        "version":  "0.2.185",
+                        "notes":  "Iconos gris y dorado con proporciones uniformes en Revit y AngelBIM Hub."
+                    },
+                    {
+                        "name":  "Lamas",
+                        "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/modulos-v0.2.185/AngelBIM-lamas-Revit2026-0.2.185.zip",
+                        "version":  "0.2.185",
+                        "id":  "lamas",
+                        "sha256":  "1EF6F924B5205BAADF7FA31261A2700E7385A12EA5DAE8A279BADCA41220726A",
+                        "revitVersion":  "2026",
+                        "notes":  "Iconos gris y dorado con proporciones uniformes en Revit y AngelBIM Hub."
+                    },
+                    {
+                        "name":  "Lamas",
+                        "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/modulos-v0.2.185/AngelBIM-lamas-Revit2027-0.2.185.zip",
+                        "version":  "0.2.185",
+                        "id":  "lamas",
+                        "sha256":  "84D34081AD8551988E4A764CF1770986928A9C4E8BC13594546C85F0985D3D1C",
+                        "revitVersion":  "2027",
+                        "notes":  "Iconos gris y dorado con proporciones uniformes en Revit y AngelBIM Hub."
+                    },
+                    {
+                        "version":  "0.2.196",
+                        "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/revit2025-v0.2.196/AngelBIM-guardado-Revit2025-0.2.196.zip",
+                        "sha256":  "81455EEC031BCEBF71F4967F9696F8F7044505A523988D4801E41788F4559484",
+                        "id":  "guardado",
+                        "name":  "Guardado automático",
+                        "revitVersion":  "2025",
+                        "notes":  "Primera versión para Revit 2025."
+                    },
+                    {
+                        "version":  "0.2.196",
+                        "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/revit2025-v0.2.196/AngelBIM-lamas-Revit2025-0.2.196.zip",
+                        "sha256":  "6BD9DF56D815676FEBC586204D80C6A8C082E06CB7E8BB5875B03C7CF40DA2B9",
+                        "id":  "lamas",
+                        "name":  "Lamas",
+                        "revitVersion":  "2025",
+                        "notes":  "Primera versión para Revit 2025."
+                    },
+                    {
+                        "version":  "0.2.196",
+                        "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/revit2025-v0.2.196/AngelBIM-patrones-Revit2025-0.2.196.zip",
+                        "sha256":  "5E410C6AEF67D54AED550DADD755C5310BD09007B505413823A6BE1FDE79741A",
+                        "id":  "patrones",
+                        "name":  "Patrones",
+                        "revitVersion":  "2025",
+                        "notes":  "Primera versión para Revit 2025."
+                    },
+                    {
+                        "version":  "0.2.196",
+                        "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/revit2025-v0.2.196/AngelBIM-plantas-Revit2025-0.2.196.zip",
+                        "sha256":  "0DE02B6AA6CEFEE1CF3C4818751C4E89792A54964341AF90B8C3BE468E5F77CF",
+                        "id":  "plantas",
+                        "name":  "Plantas tipo",
+                        "revitVersion":  "2025",
+                        "notes":  "Primera versión para Revit 2025."
+                    },
+                    {
+                        "version":  "0.2.196",
+                        "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/revit2025-v0.2.196/AngelBIM-trazo-Revit2025-0.2.196.zip",
+                        "sha256":  "84D52EF91E1A7FB9DF09AE50D1C84C0C083F90B7F317310654BBD5CC0243CB8A",
+                        "id":  "trazo",
+                        "name":  "Trazo",
+                        "revitVersion":  "2025",
+                        "notes":  "Primera versión para Revit 2025."
+                    },
+                    {
+                        "name":  "Trazo",
+                        "version":  "0.6.9",
+                        "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/v0.6.9/AngelBIM-trazo-Revit2025-0.6.9.zip",
+                        "sha256":  "E78E5CED965335FF4657DF2F7850EA271A536625BE2FCD550817F924CE6A7DBA",
+                        "id":  "trazo",
+                        "notes":  "Angel BIM 0.6.9. Notas completas: https://github.com/angelstvom-sys/angelbim-descargas/releases/tag/v0.6.9",
+                        "revitVersion":  "2025"
+                    },
+                    {
+                        "name":  "Patrones",
+                        "version":  "0.6.9",
+                        "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/v0.6.9/AngelBIM-patrones-Revit2025-0.6.9.zip",
+                        "sha256":  "AF51CA702AD9AF4E2D0DF4A1FA18B9EB7DB9848B97C21C25070A0B68C5F3D8EE",
+                        "id":  "patrones",
+                        "notes":  "Angel BIM 0.6.9. Notas completas: https://github.com/angelstvom-sys/angelbim-descargas/releases/tag/v0.6.9",
+                        "revitVersion":  "2025"
+                    },
+                    {
+                        "name":  "Lamas",
+                        "version":  "0.6.9",
+                        "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/v0.6.9/AngelBIM-lamas-Revit2025-0.6.9.zip",
+                        "sha256":  "49F14B2FF5EDFADC0CD9C63EB3336718609B9127E600062C7630C6573AF939DB",
+                        "id":  "lamas",
+                        "notes":  "Angel BIM 0.6.9. Notas completas: https://github.com/angelstvom-sys/angelbim-descargas/releases/tag/v0.6.9",
+                        "revitVersion":  "2025"
+                    },
+                    {
+                        "name":  "Plantas tipo",
+                        "version":  "0.6.9",
+                        "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/v0.6.9/AngelBIM-plantas-Revit2025-0.6.9.zip",
+                        "sha256":  "53E6A8893E78B542DF181F680C81074500B0AE91B36F00C539FC8F906E1E898C",
+                        "id":  "plantas",
+                        "notes":  "Angel BIM 0.6.9. Notas completas: https://github.com/angelstvom-sys/angelbim-descargas/releases/tag/v0.6.9",
+                        "revitVersion":  "2025"
+                    },
+                    {
+                        "name":  "AutoSave+",
+                        "version":  "0.6.9",
+                        "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/v0.6.9/AngelBIM-guardado-Revit2025-0.6.9.zip",
+                        "sha256":  "63E0CFEB8B19759BEE25DA882EA79F07EA239A2C82FB2368C123EF9A9C523BB5",
+                        "id":  "guardado",
+                        "notes":  "Angel BIM 0.6.9. Notas completas: https://github.com/angelstvom-sys/angelbim-descargas/releases/tag/v0.6.9",
+                        "revitVersion":  "2025"
+                    },
+                    {
+                        "name":  "Trazo",
+                        "version":  "0.6.9",
+                        "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/v0.6.9/AngelBIM-trazo-Revit2026-0.6.9.zip",
+                        "sha256":  "2DAAD9C091A9EF6AAE812CBE92BE0AAAC8AA8089FFC369402CD9FF45C29FC8E6",
+                        "id":  "trazo",
+                        "notes":  "Angel BIM 0.6.9. Notas completas: https://github.com/angelstvom-sys/angelbim-descargas/releases/tag/v0.6.9",
+                        "revitVersion":  "2026"
+                    },
+                    {
+                        "name":  "Patrones",
+                        "version":  "0.6.9",
+                        "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/v0.6.9/AngelBIM-patrones-Revit2026-0.6.9.zip",
+                        "sha256":  "CB30B597FD92B9D1B8717BED9449E9EB3B75D78D396037165BDAF9BF07FDE844",
+                        "id":  "patrones",
+                        "notes":  "Angel BIM 0.6.9. Notas completas: https://github.com/angelstvom-sys/angelbim-descargas/releases/tag/v0.6.9",
+                        "revitVersion":  "2026"
+                    },
+                    {
+                        "name":  "Lamas",
+                        "version":  "0.6.9",
+                        "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/v0.6.9/AngelBIM-lamas-Revit2026-0.6.9.zip",
+                        "sha256":  "9455DE8030C91931EDF2853CE46A38DD10008DA4F1C2790E174E2FEA8E21C4FA",
+                        "id":  "lamas",
+                        "notes":  "Angel BIM 0.6.9. Notas completas: https://github.com/angelstvom-sys/angelbim-descargas/releases/tag/v0.6.9",
+                        "revitVersion":  "2026"
+                    },
+                    {
+                        "name":  "Plantas tipo",
+                        "version":  "0.6.9",
+                        "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/v0.6.9/AngelBIM-plantas-Revit2026-0.6.9.zip",
+                        "sha256":  "AEF206970DA4EA46977CF5A9A8EA9E17EDB0F8265645E7A61497943049D73E47",
+                        "id":  "plantas",
+                        "notes":  "Angel BIM 0.6.9. Notas completas: https://github.com/angelstvom-sys/angelbim-descargas/releases/tag/v0.6.9",
+                        "revitVersion":  "2026"
+                    },
+                    {
+                        "name":  "AutoSave+",
+                        "version":  "0.6.9",
+                        "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/v0.6.9/AngelBIM-guardado-Revit2026-0.6.9.zip",
+                        "sha256":  "013F4A7E5F0EB1ACAA124CA5C4B1B13EE0D862AE5FFA876FD1D87429E55049EB",
+                        "id":  "guardado",
+                        "notes":  "Angel BIM 0.6.9. Notas completas: https://github.com/angelstvom-sys/angelbim-descargas/releases/tag/v0.6.9",
+                        "revitVersion":  "2026"
+                    },
+                    {
+                        "name":  "Trazo",
+                        "version":  "0.6.9",
+                        "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/v0.6.9/AngelBIM-trazo-Revit2027-0.6.9.zip",
+                        "sha256":  "A987CC50B2868B418CE6D6228AFB194994B8A17D2DCD7843450C570A81D27F5D",
+                        "id":  "trazo",
+                        "notes":  "Angel BIM 0.6.9. Notas completas: https://github.com/angelstvom-sys/angelbim-descargas/releases/tag/v0.6.9",
+                        "revitVersion":  "2027"
+                    },
+                    {
+                        "name":  "Patrones",
+                        "version":  "0.6.9",
+                        "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/v0.6.9/AngelBIM-patrones-Revit2027-0.6.9.zip",
+                        "sha256":  "A49FFC0F08EA72275774F620B9AE37CAF25CA0FC3A3F4A54EC2F5E625025B64E",
+                        "id":  "patrones",
+                        "notes":  "Angel BIM 0.6.9. Notas completas: https://github.com/angelstvom-sys/angelbim-descargas/releases/tag/v0.6.9",
+                        "revitVersion":  "2027"
+                    },
+                    {
+                        "name":  "Lamas",
+                        "version":  "0.6.9",
+                        "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/v0.6.9/AngelBIM-lamas-Revit2027-0.6.9.zip",
+                        "sha256":  "ABE61204245F76B82F279850144964663560EB50CD094F153B9A9DE2EC90A908",
+                        "id":  "lamas",
+                        "notes":  "Angel BIM 0.6.9. Notas completas: https://github.com/angelstvom-sys/angelbim-descargas/releases/tag/v0.6.9",
+                        "revitVersion":  "2027"
+                    },
+                    {
+                        "name":  "Plantas tipo",
+                        "version":  "0.6.9",
+                        "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/v0.6.9/AngelBIM-plantas-Revit2027-0.6.9.zip",
+                        "sha256":  "D6B7129D58AC434B03B0E095BAD21BB80E4F867A7A9F83F47EED76559441E438",
+                        "id":  "plantas",
+                        "notes":  "Angel BIM 0.6.9. Notas completas: https://github.com/angelstvom-sys/angelbim-descargas/releases/tag/v0.6.9",
+                        "revitVersion":  "2027"
+                    },
+                    {
+                        "name":  "AutoSave+",
+                        "version":  "0.6.9",
+                        "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/v0.6.9/AngelBIM-guardado-Revit2027-0.6.9.zip",
+                        "sha256":  "A75435B091B6596229A6721E45DA1CEE64E50185704851E124F07A997440E2DE",
+                        "id":  "guardado",
+                        "notes":  "Angel BIM 0.6.9. Notas completas: https://github.com/angelstvom-sys/angelbim-descargas/releases/tag/v0.6.9",
+                        "revitVersion":  "2027"
+                    }
+                ],
+    "hub":  {
+                "name":  "Angel Hub",
+                "version":  "0.6.9",
+                "url":  "https://github.com/angelstvom-sys/angelbim-descargas/releases/download/v0.6.9/Instalar-AngelBIM-Hub-0.6.9.exe",
+                "sha256":  "2873887C4D14FAC00D1DADC5919A5C6DA1A29B4B56F8BF8C18AA7EBD8BF5399B",
+                "id":  "hub",
+                "notes":  "Angel BIM 0.6.9. Notas completas: https://github.com/angelstvom-sys/angelbim-descargas/releases/tag/v0.6.9"
+            }
 }
